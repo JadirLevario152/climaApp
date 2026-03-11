@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌤️ Consulta el Clima 🌤️</h1>
+        
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="cityInput" 
+                placeholder="Ciudad (ej: Mexico City, London, Tokyo)"
+            >
+            <select id="countrySelect">
+                <option value="">Selecciona un país (opcional)</option>
+                <option value="MX">México</option>
+                <option value="US">Estados Unidos</option>
+                <option value="GB">Reino Unido</option>
+                <option value="ES">España</option>
+                <option value="FR">Francia</option>
+                <option value="IT">Italia</option>
+                <option value="DE">Alemania</option>
+                <option value="AR">Argentina</option>
+                <option value="CO">Colombia</option>
+                <option value="PE">Perú</option>
+                <option value="CL">Chile</option>
+                <option value="BR">Brasil</option>
+                <option value="CA">Canadá</option>
+                <option value="AU">Australia</option>
+                <option value="JP">Japón</option>
+                <option value="CN">China</option>
+                <option value="IN">India</option>
+                <option value="RU">Rusia</option>
+                <option value="ZA">Sudáfrica</option>
+                <option value="EG">Egipto</option>
+            </select>
+            <button id="searchBtn">Buscar</button>
+        </div>
+
+        <div class="weather-card" id="weatherCard">
+            <p class="placeholder">Ingresa una ciudad para ver el clima</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
